@@ -10,6 +10,8 @@
 [ext_resource type="PackedScene" uid="uid://cobfo5lkorgdu" path="res://scenes/slime_enemy.tscn" id="6_p57ef"]
 [ext_resource type="FontFile" uid="uid://4apcrehvl8m1" path="res://assets/fonts/PixelOperator8.ttf" id="7_u5sy4"]
 [ext_resource type="FontFile" uid="uid://c8fwufct8e7i2" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="9_0tnpc"]
+[ext_resource type="PackedScene" path="res://scenes/pause_menu.tscn" id="90_pause"]
+[ext_resource type="PackedScene" path="res://scenes/goal.tscn" id="91_goal"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lnu2h"]
 texture = ExtResource("2_yqjtg")
@@ -235,9 +237,9 @@ script = ExtResource("1_gee14")
 
 [node name="Etiqueta puntuacion" type="Label" parent="gameManager" unique_id=243828049]
 offset_left = 519.0
-offset_top = -158.0
+offset_top = -196.0
 offset_right = 656.0
-offset_bottom = -139.0
+offset_bottom = -177.0
 theme_override_colors/font_color = Color(0.09803922, 0.3137255, 0.7529412, 1)
 theme_override_fonts/font = ExtResource("9_0tnpc")
 theme_override_font_sizes/font_size = 8
@@ -362,3 +364,8 @@ theme_override_fonts/font = ExtResource("7_u5sy4")
 theme_override_font_sizes/font_size = 8
 text = "Lo conseguiste!"
 horizontal_alignment = 1
+
+[node name="PauseMenu" parent="." instance=ExtResource("90_pause")]
+
+[node name="Goal" parent="." instance=ExtResource("91_goal")]
+position = Vector2(624, -128)
