@@ -1,4 +1,4 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://dxgv067ecye3o"]
 
 [ext_resource type="Script" uid="uid://bvbrfyce4j8n0" path="res://scripts/game_manager.gd" id="1_gee14"]
 [ext_resource type="PackedScene" uid="uid://7fq0kr0xg1u3" path="res://scenes/player.tscn" id="1_uwrxv"]
@@ -8,7 +8,6 @@
 [ext_resource type="PackedScene" uid="uid://by6xhdbbg5kol" path="res://scenes/coin.tscn" id="4_lbhrr"]
 [ext_resource type="PackedScene" uid="uid://57rnja688x0j" path="res://scenes/killzone.tscn" id="5_iywne"]
 [ext_resource type="PackedScene" uid="uid://cobfo5lkorgdu" path="res://scenes/slime_enemy.tscn" id="6_p57ef"]
-[ext_resource type="FontFile" uid="uid://4apcrehvl8m1" path="res://assets/fonts/PixelOperator8.ttf" id="7_u5sy4"]
 [ext_resource type="FontFile" uid="uid://c8fwufct8e7i2" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="9_0tnpc"]
 [ext_resource type="PackedScene" path="res://scenes/pause_menu.tscn" id="90_pause"]
 [ext_resource type="PackedScene" path="res://scenes/goal.tscn" id="91_goal"]
@@ -190,44 +189,6 @@ sources/0 = SubResource("TileSetAtlasSource_lnu2h")
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_nifb5"]
 
-[sub_resource type="Animation" id="Animation_lnu2h"]
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath(".:position")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Vector2(336, 38)]
-}
-
-[sub_resource type="Animation" id="Animation_lbhrr"]
-resource_name = "move"
-length = 1.5
-loop_mode = 2
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath(".:position")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 1.5),
-"transitions": PackedFloat32Array(1, 1),
-"update": 0,
-"values": [Vector2(336, 38), Vector2(433, 38)]
-}
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_iywne"]
-_data = {
-&"RESET": SubResource("Animation_lnu2h"),
-&"move": SubResource("Animation_lbhrr")
-}
-
 [node name="Game" type="Node2D" unique_id=880572032]
 
 [node name="HUD" parent="." unique_id=229808931 instance=ExtResource("1_vtaks")]
@@ -251,7 +212,6 @@ horizontal_alignment = 1
 metadata/_edit_use_anchors_ = true
 
 [node name="TileMap" type="TileMap" parent="." unique_id=994109279]
-position = Vector2(0, 0)
 tile_set = SubResource("TileSet_ndffr")
 format = 2
 layer_0/name = "BackGround"
@@ -260,14 +220,14 @@ layer_1/name = "Mid"
 layer_1/tile_data = PackedInt32Array(327677, 131072, 0, 393213, 131072, 1, 458749, 131072, 1, 327678, 131072, 0, 393214, 131072, 1, 458750, 131072, 1, 327679, 131072, 0, 393215, 131072, 1, 458751, 131072, 1, 262144, 131072, 0, 327680, 131072, 1, 393216, 131072, 1, 262145, 131072, 0, 327681, 131072, 1, 393217, 131072, 1, 262146, 131072, 0, 327682, 131072, 1, 393218, 131072, 1, 262147, 131072, 0, 327683, 131072, 1, 393219, 131072, 1, 262148, 131072, 0, 327684, 131072, 1, 393220, 131072, 1, 262149, 131072, 0, 327685, 131072, 1, 393221, 131072, 1, 262150, 131072, 0, 327686, 131072, 1, 393222, 131072, 1, 262151, 131072, 0, 327687, 131072, 1, 393223, 131072, 1, 262152, 131072, 0, 327688, 131072, 1, 393224, 131072, 1, 262153, 131072, 0, 327689, 131072, 1, 393225, 131072, 1, 262157, 131072, 0, 327693, 131072, 1, 393229, 131072, 1, 262158, 131072, 0, 327694, 131072, 1, 393230, 131072, 1, 262159, 131072, 0, 327695, 131072, 1, 393231, 131072, 1, 262160, 131072, 0, 327696, 131072, 1, 393232, 131072, 1, 262161, 131072, 0, 327697, 131072, 1, 393233, 131072, 1, 262162, 131072, 0, 327698, 131072, 1, 393234, 131072, 1, 196630, 131072, 0, 262166, 131072, 1, 327702, 131072, 1, 393238, 131072, 1, 196631, 131072, 0, 262167, 131072, 1, 327703, 131072, 1, 393239, 131072, 1, 196632, 131072, 0, 262168, 131072, 1, 327704, 131072, 1, 393240, 131072, 1, 196633, 131072, 0, 262169, 131072, 1, 327705, 131072, 1, 393241, 131072, 1, 131100, 131072, 0, 196636, 131072, 1, 262172, 131072, 1, 327708, 131072, 1, 393244, 131072, 1, 131101, 131072, 0, 196637, 131072, 1, 262173, 131072, 1, 327709, 131072, 1, 393245, 131072, 1, 131102, 131072, 0, 196638, 131072, 1, 262174, 131072, 1, 327710, 131072, 1, 393246, 131072, 1, 131106, 131072, 0, 196642, 131072, 1, 262178, 131072, 1, 327714, 131072, 1, 393250, 131072, 1, 131107, 131072, 0, 196643, 131072, 1, 262179, 131072, 1, 327715, 131072, 1, 393251, 131072, 1, 131108, 131072, 0, 196644, 131072, 1, 262180, 131072, 1, 327716, 131072, 1, 393252, 131072, 1, 262211, 131072, 0, 327747, 131072, 1, 393283, 131072, 1, 262212, 131072, 0, 327748, 131072, 1, 393284, 131072, 1, 262213, 131072, 0, 327749, 131072, 1, 393285, 131072, 1, 262214, 131072, 0, 327750, 131072, 1, 393286, 131072, 1, 262215, 131072, 0, 327751, 131072, 1, 393287, 131072, 1, 262216, 131072, 0, 327752, 131072, 1, 393288, 131072, 1, 262217, 131072, 0, 327753, 131072, 1, 393289, 131072, 1, 262218, 131072, 0, 327754, 131072, 1, 393290, 131072, 1, 196689, 131072, 0, 262225, 131072, 1, 327761, 131072, 1, 393297, 131072, 1, 196690, 131072, 0, 262226, 131072, 1, 327762, 131072, 1, 393298, 131072, 1, 196691, 131072, 0, 262227, 131072, 1, 327763, 131072, 1, 393299, 131072, 1, 196692, 131072, 0, 262228, 131072, 1, 327764, 131072, 1, 393300, 131072, 1, 196693, 131072, 0, 262229, 131072, 1, 327765, 131072, 1, 393301, 131072, 1, 196694, 131072, 0, 262230, 131072, 1, 327766, 131072, 1, 393302, 131072, 1, 196695, 131072, 0, 262231, 131072, 1, 327767, 131072, 1, 393303, 131072, 1, 196696, 131072, 0, 262232, 131072, 1, 327768, 131072, 1, 393304, 131072, 1, 196697, 131072, 0, 262233, 131072, 1, 327769, 131072, 1, 393305, 131072, 1, -196557, 131072, 0, -131021, 131072, 1, -196556, 131072, 0, -131020, 131072, 1, -196555, 131072, 0, -131019, 131072, 1, -196554, 131072, 0, -131018, 131072, 1, -196553, 131072, 0, -131017, 131072, 1, -196552, 131072, 0, -131016, 131072, 1, -196551, 131072, 0, -131015, 131072, 1, 65576, 131072, 2, -65492, 131072, 2, -196560, 131072, 2, 131071, 327680, 3, 196607, 327680, 4, 262143, 327680, 5, 65541, 327680, 3, 131077, 327680, 4, 196613, 327680, 5, 65551, 327680, 3, 131087, 327680, 4, 196623, 327680, 5)
 
 [node name="Player" parent="." unique_id=2068952572 instance=ExtResource("1_uwrxv")]
-position = Vector2(24, 62)
+position = Vector2(1417, 41)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=618216917]
 position = Vector2(0, -11)
 zoom = Vector2(4, 4)
 limit_left = -80
-limit_bottom = 110
 limit_right = 1472
+limit_bottom = 110
 position_smoothing_enabled = true
 
 [node name="Killzone" parent="." unique_id=2093296732 instance=ExtResource("5_iywne")]
@@ -276,89 +236,88 @@ position = Vector2(85, 120)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=381323026]
 shape = SubResource("WorldBoundaryShape2D_nifb5")
 
-[node name="Coins" type="Node" parent="."]
+[node name="Coins" type="Node" parent="." unique_id=933058119]
 
-[node name="Coin1" parent="Coins" instance=ExtResource("4_lbhrr")]
+[node name="Coin1" parent="Coins" unique_id=459068959 instance=ExtResource("4_lbhrr")]
 position = Vector2(184, 36)
 
-[node name="Coin2" parent="Coins" instance=ExtResource("4_lbhrr")]
+[node name="Coin2" parent="Coins" unique_id=78960692 instance=ExtResource("4_lbhrr")]
 position = Vector2(328, 20)
 
-[node name="Coin3" parent="Coins" instance=ExtResource("4_lbhrr")]
+[node name="Coin3" parent="Coins" unique_id=1537725606 instance=ExtResource("4_lbhrr")]
 position = Vector2(432, 4)
 
-[node name="Coin4" parent="Coins" instance=ExtResource("4_lbhrr")]
+[node name="Coin4" parent="Coins" unique_id=1928533489 instance=ExtResource("4_lbhrr")]
 position = Vector2(520, 4)
 
-[node name="Coin5" parent="Coins" instance=ExtResource("4_lbhrr")]
+[node name="Coin5" parent="Coins" unique_id=224095396 instance=ExtResource("4_lbhrr")]
 position = Vector2(616, -12)
 
-[node name="Coin6" parent="Coins" instance=ExtResource("4_lbhrr")]
+[node name="Coin6" parent="Coins" unique_id=1714960626 instance=ExtResource("4_lbhrr")]
 position = Vector2(680, -44)
 
-[node name="Coin7" parent="Coins" instance=ExtResource("4_lbhrr")]
+[node name="Coin7" parent="Coins" unique_id=758641302 instance=ExtResource("4_lbhrr")]
 position = Vector2(744, -76)
 
-[node name="Coin8" parent="Coins" instance=ExtResource("4_lbhrr")]
+[node name="Coin8" parent="Coins" unique_id=1480478707 instance=ExtResource("4_lbhrr")]
 position = Vector2(800, -76)
 
-[node name="Coin9" parent="Coins" instance=ExtResource("4_lbhrr")]
+[node name="Coin9" parent="Coins" unique_id=1926313642 instance=ExtResource("4_lbhrr")]
 position = Vector2(960, -76)
 
-[node name="Coin10" parent="Coins" instance=ExtResource("4_lbhrr")]
+[node name="Coin10" parent="Coins" unique_id=663839762 instance=ExtResource("4_lbhrr")]
 position = Vector2(1039, -52)
 
-[node name="Coin11" parent="Coins" instance=ExtResource("4_lbhrr")]
+[node name="Coin11" parent="Coins" unique_id=504909469 instance=ExtResource("4_lbhrr")]
 position = Vector2(1248, 20)
 
-[node name="Coin12" parent="Coins" instance=ExtResource("4_lbhrr")]
+[node name="Coin12" parent="Coins" unique_id=737026283 instance=ExtResource("4_lbhrr")]
 position = Vector2(256, 54)
 
-[node name="Coin13" parent="Coins" instance=ExtResource("4_lbhrr")]
+[node name="Coin13" parent="Coins" unique_id=27747059 instance=ExtResource("4_lbhrr")]
 position = Vector2(872, -58)
 
-[node name="Coin14" parent="Coins" instance=ExtResource("4_lbhrr")]
+[node name="Coin14" parent="Coins" unique_id=1908948686 instance=ExtResource("4_lbhrr")]
 position = Vector2(1136, 54)
 
-[node name="Coin15" parent="Coins" instance=ExtResource("4_lbhrr")]
+[node name="Coin15" parent="Coins" unique_id=141942987 instance=ExtResource("4_lbhrr")]
 position = Vector2(1368, 38)
 
-[node name="Platforms" type="Node" parent="."]
+[node name="Platforms" type="Node" parent="." unique_id=982614209]
 
-[node name="Platform1" parent="Platforms" instance=ExtResource("3_lnu2h")]
+[node name="Platform1" parent="Platforms" unique_id=1664685409 instance=ExtResource("3_lnu2h")]
 position = Vector2(1008, -20)
 
-[node name="Platform2" parent="Platforms" instance=ExtResource("3_lnu2h")]
+[node name="Platform2" parent="Platforms" unique_id=865549415 instance=ExtResource("3_lnu2h")]
 position = Vector2(1070, 20)
 
-[node name="MovingPlatform1" parent="Platforms" instance=ExtResource("92_mplat")]
+[node name="MovingPlatform1" parent="Platforms" unique_id=165806271 instance=ExtResource("92_mplat")]
 position = Vector2(1220, 68)
-travel = Vector2(48, 0)
 duration = 2.2
 
-[node name="Slimes" type="Node" parent="."]
+[node name="Slimes" type="Node" parent="." unique_id=785940722]
 
-[node name="Slime1" parent="Slimes" instance=ExtResource("6_p57ef")]
+[node name="Slime1" parent="Slimes" unique_id=1307732342 instance=ExtResource("6_p57ef")]
 position = Vector2(248, 64)
 patrol_range = 28.0
 
-[node name="Slime2" parent="Slimes" instance=ExtResource("6_p57ef")]
+[node name="Slime2" parent="Slimes" unique_id=29183100 instance=ExtResource("6_p57ef")]
 position = Vector2(1112, 64)
 patrol_range = 26.0
 
-[node name="Slime3" parent="Slimes" instance=ExtResource("6_p57ef")]
+[node name="Slime3" parent="Slimes" unique_id=478455297 instance=ExtResource("6_p57ef")]
 position = Vector2(1336, 48)
 patrol_range = 22.0
 
-[node name="Slime4" parent="Slimes" instance=ExtResource("6_p57ef")]
+[node name="Slime4" parent="Slimes" unique_id=1711215643 instance=ExtResource("6_p57ef")]
 position = Vector2(864, -48)
 patrol_range = 30.0
 
-[node name="PauseMenu" parent="." instance=ExtResource("90_pause")]
+[node name="PauseMenu" parent="." unique_id=1732753392 instance=ExtResource("90_pause")]
 
-[node name="Goal" parent="." instance=ExtResource("91_goal")]
+[node name="Goal" parent="." unique_id=2029028981 instance=ExtResource("91_goal")]
 position = Vector2(1384, 32)
 
-[node name="Bat1" parent="." instance=ExtResource("93_bat")]
+[node name="Bat1" parent="." unique_id=445107277 instance=ExtResource("93_bat")]
 position = Vector2(248, 24)
 patrol_range = 40.0
